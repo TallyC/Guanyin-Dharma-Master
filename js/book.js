@@ -875,7 +875,7 @@
   }
 
   function updateCheckInButtonState() {
-    const isChecked = CalendarCompanion.isTodayRecorded();
+    const isChecked = CalendarCompanion.isTodayPracticed();
     [
       { btn: el.recordPracticeBtn, txt: el.recordPracticeText },
       { btn: el.drawerRecordBtn, txt: el.drawerRecordText }

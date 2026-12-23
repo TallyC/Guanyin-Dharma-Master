@@ -10905,7 +10905,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "蚖蛇及蝮蠍　氣毒煙火然　念彼觀音力　尋聲自回去",
+            "text": "蚖蛇及蝮蠍　氣毒煙火然　念彼觀音力　尋聲自迴去",
             "words": [
               {
                 "char": "蚖",
@@ -11013,7 +11013,7 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": "zì"
               },
               {
-                "char": "回",
+                "char": "迴",
                 "zh": "ㄏㄨㄟˊ",
                 "py": "huí"
               },
@@ -34363,7 +34363,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "蚖蛇及蝮蠍　氣毒煙火然　念彼觀音力　尋聲自回去",
+            "text": "蚖蛇及蝮蠍　氣毒煙火然　念彼觀音力　尋聲自迴去",
             "words": [
               {
                 "char": "蚖",
@@ -34471,7 +34471,7 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": "zì"
               },
               {
-                "char": "回",
+                "char": "迴",
                 "zh": "ㄏㄨㄟˊ",
                 "py": "huí"
               },
