@@ -10305,7 +10305,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "或蒙王難苦　臨刑欲壽終　念彼觀音力　刀尋段段壞",
+            "text": "或遭王難苦　臨刑欲壽終　念彼觀音力　刀尋段段壞",
             "words": [
               {
                 "char": "或",
@@ -10313,9 +10313,9 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": "huò"
               },
               {
-                "char": "蒙",
-                "zh": "ㄇㄥˊ",
-                "py": "méng"
+                "char": "遭",
+                "zh": "ㄗㄠ",
+                "py": "zāo"
               },
               {
                 "char": "王",
@@ -11505,7 +11505,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "真觀清淨觀　廣大智慧觀　梵觀及慈觀　常願常瞻仰",
+            "text": "真觀清淨觀　廣大智慧觀　悲觀及慈觀　常願常瞻仰",
             "words": [
               {
                 "char": "真",
@@ -11568,9 +11568,9 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": ""
               },
               {
-                "char": "梵",
-                "zh": "ㄈㄢˋ",
-                "py": "fàn"
+                "char": "悲",
+                "zh": "ㄅㄟ",
+                "py": "bēi"
               },
               {
                 "char": "觀",
@@ -33763,7 +33763,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "或蒙王難苦　臨刑欲壽終　念彼觀音力　刀尋段段壞",
+            "text": "或遭王難苦　臨刑欲壽終　念彼觀音力　刀尋段段壞",
             "words": [
               {
                 "char": "或",
@@ -33771,9 +33771,9 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": "huò"
               },
               {
-                "char": "蒙",
-                "zh": "ㄇㄥˊ",
-                "py": "méng"
+                "char": "遭",
+                "zh": "ㄗㄠ",
+                "py": "zāo"
               },
               {
                 "char": "王",
@@ -34963,7 +34963,7 @@ window.GUANYIN_PRACTICE_DATA = {
             ]
           },
           {
-            "text": "真觀清淨觀　廣大智慧觀　梵觀及慈觀　常願常瞻仰",
+            "text": "真觀清淨觀　廣大智慧觀　悲觀及慈觀　常願常瞻仰",
             "words": [
               {
                 "char": "真",
@@ -35026,9 +35026,9 @@ window.GUANYIN_PRACTICE_DATA = {
                 "py": ""
               },
               {
-                "char": "梵",
-                "zh": "ㄈㄢˋ",
-                "py": "fàn"
+                "char": "悲",
+                "zh": "ㄅㄟ",
+                "py": "bēi"
               },
               {
                 "char": "觀",
